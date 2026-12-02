@@ -1,0 +1,4 @@
+# Zetton license list
+# format: UID|label|berlaku-sampai (YYYY-MM-DD, boleh kosong)
+# akun berdasar nama: name:NamaPlayer|label|tanggal
+517064||
