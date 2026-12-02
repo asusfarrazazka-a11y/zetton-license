@@ -2,3 +2,4 @@
 # format: UID|label|berlaku-sampai (YYYY-MM-DD, boleh kosong)
 # akun berdasar nama: name:NamaPlayer|label|tanggal
 123456||
+517064||
